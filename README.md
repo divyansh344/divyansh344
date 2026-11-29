@@ -7,7 +7,7 @@ I write synthesizable Verilog/SystemVerilog and bring it up on Xilinx/AMD FPGAs 
 
 | Project | What it is | Key result | Link |
 |---|---|---|---|
-| IEEE 802.1Qcr Asynchronous Traffic Shaper | TSN traffic shaper for 16 flows and 4 priority classes, with an AXI4-Stream/AXI4-Lite datapath, on Kria KR260. Team project; I did the RTL and FPGA prototyping. | 100 MHz timing closed (Fmax 162.7 MHz). Bit-exact against a Python model over 4,000 random frames, on-board via AXI DMA loopback. | [repo](https://github.com/Manjeet-Marandi/Asynchronous_Traffic_Shaper) |
+| IEEE 802.1Qcr Asynchronous Traffic Shaper | TSN traffic shaper for 16 flows and 4 priority classes, with an AXI4-Stream/AXI4-Lite datapath, on Kria KR260. Team project; I did the RTL and FPGA prototyping. | 100 MHz timing closed (Fmax 162.7 MHz). Bit-exact against a Python model over 4,000 random frames, on-board via AXI DMA loopback. | [repo](https://github.com/divyansh344/IEEE-802.1Qcr-Asynchronous-Traffic-Shaper.git) |
 | 5-Stage Pipelined RISC-V Core & SoC | RV32I core with forwarding, load-use stalls and branch interlocks, wrapped in AXI4-Lite on Kria KR260 | Runs compiled bare-metal C (Bubble Sort, Radix Sort) on FPGA hardware via PYNQ | [repo](https://github.com/divyansh344/riscv-pipelined-core) |
 | Pipelined Image Convolution Accelerator | Parameterized SystemVerilog 2D convolution: BRAM line buffers feeding 4 parallel 3×3 engines at 1 pixel/clock | 100 MHz post-route on Zynq-7000 (Fmax 116.4 MHz). Bit-exact 512×512 Sobel output against a Python model. | [repo](https://github.com/divyansh344/Pipelined-Image-Convolution-Accelerator) |
 
